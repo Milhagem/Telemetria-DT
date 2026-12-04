@@ -7,9 +7,9 @@
 #include "dados.hpp"
 #include "queues.hpp"
 
-constexpr uint8_t ALERT_PIN = 7;
-constexpr uint8_t SDA_PIN   = 8;
-constexpr uint8_t SCL_PIN   = 9;
+constexpr uint8_t ALERT_PIN = 9;
+constexpr uint8_t SDA_PIN   = 4;
+constexpr uint8_t SCL_PIN   = 8;
 
 Adafruit_INA228 ina228;
 TaskHandle_t handleINA = nullptr;

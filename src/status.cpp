@@ -1,8 +1,8 @@
 #include <Arduino.h>
 #include "status.hpp"
 
-constexpr uint8_t LED_R = 42;
-constexpr uint8_t LED_G = 41;
+constexpr uint8_t LED_R = 39;
+constexpr uint8_t LED_G = 40;
 
 void iniciarLEDs() {
 
